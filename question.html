@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Answer the Question</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #F5F5DC;
+            color: #333;
+        }
+        
+        .charcoal-bg {
+            background-color: #36454F;
+        }
+        
+        .dark-green {
+            color: #2E8B57;
+        }
+        
+        .beige-bg {
+            background-color: #F5F5DC;
+        }
+        
+        .btn-submit {
+            background: linear-gradient(135deg, #36454F 0%, #2E8B57 100%);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-submit:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .input-field {
+            border-bottom: 2px solid #2E8B57;
+            transition: all 0.3s ease;
+        }
+        
+        .input-field:focus {
+            border-bottom: 2px solid #36454F;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+    <main class="flex-grow flex items-center justify-center p-4">
+        <div class="max-w-2xl w-full" data-aos="fade-up" data-aos-duration="1000">
+            <div class="charcoal-bg rounded-xl p-8 shadow-xl">
+                <h1 class="text-3xl md:text-4xl font-bold text-white mb-6 text-center">Answer This Question</h1>
+                <p class="text-white mb-8 text-center">Please answer this question correctly:</p>
+                
+                <div class="mb-8">
+                    <p class="text-white font-semibold mb-4 text-center">[WHICH MOUNTAIN WAS THE TALLEST MOUNTAIN IN THE WORLD BEFORE MOUNT EVEREST WAS DISCOVERED?]</p>
+                    <div class="flex justify-center">
+                        <div class="w-full max-w-md">
+                            <input type="text" id="answerInput" class="input-field bg-transparent w-full text-white placeholder-gray-400 focus:outline-none py-2 px-1" placeholder="Your answer...">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="flex justify-center">
+                    <button id="submitBtn" class="btn-submit text-white font-semibold py-3 px-6 rounded-full inline-flex items-center">
+                        <span>Submit Answer</span>
+                        <i data-feather="check" class="ml-2"></i>
+                    </button>
+                </div>
+                
+                <p id="errorMsg" class="text-red-300 mt-4 text-center hidden">That's not correct. Try again!</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="charcoal-bg text-white text-center py-4">
+        <p>Made with <i data-feather="triangle" class="inline text-red-400"></i> for someone special</p>
+    </footer>
+
+    <script>
+        AOS.init();
+        feather.replace();
+        
+        document.getElementById('submitBtn').addEventListener('click', function() {
+            // Replace this with your actual question validation logic
+            const userAnswer = document.getElementById('answerInput').value.trim().toLowerCase();
+            const correctAnswer = ("mount everest");// Replace with your correct answer
+
+            if(userAnswer === correctAnswer) {
+                window.location.href = 'birthday.html';
+            } else {
+                document.getElementById('errorMsg').classList.remove('hidden');
+            }
+        });
+        
+        // Allow pressing Enter to submit
+        document.getElementById('answerInput').addEventListener('keypress', function(e) {
+            if(e.key === 'Enter') {
+                document.getElementById('submitBtn').click();
+            }
+        });
+    </script>
+</body>
+</html>

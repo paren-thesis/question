@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0"
+		/>
+		<title>Special Question</title>
+		<script src="https://cdn.tailwindcss.com"></script>
+		<link
+			href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+			rel="stylesheet"
+		/>
+		<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+		<style>
+			@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap");
+			body {
+				font-family: "Montserrat", sans-serif;
+				background: linear-gradient(135deg, #18181b 0%, #232323 100%);
+				color: #e5e5e5;
+			}
+			.black-bg {
+				background: linear-gradient(135deg, #232323 0%, #18181b 100%);
+			}
+			.deep-black {
+				color: #0a0a0a;
+			}
+			.name-animation {
+				font-family: "Playfair Display", serif;
+				background: linear-gradient(90deg, #232323, #18181b);
+				-webkit-background-clip: text;
+				background-clip: text;
+				color: transparent;
+				animation: glow 2s ease-in-out infinite alternate;
+			}
+			@keyframes glow {
+				from {
+					text-shadow: 0 0 5px rgba(30, 30, 30, 0.5);
+				}
+				to {
+					text-shadow: 0 0 15px rgba(0, 0, 0, 0.8),
+						0 0 30px rgba(40, 40, 40, 0.6);
+				}
+			}
+			.btn-mystery {
+				background: linear-gradient(135deg, #232323 0%, #18181b 100%);
+				border: 1px solid #333;
+				transition: all 0.3s ease;
+			}
+			.btn-mystery:hover {
+				transform: translateY(-3px) scale(1.03);
+				box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+				background: linear-gradient(135deg, #18181b 0%, #232323 100%);
+			}
+			.envelope {
+				transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+			}
+			.envelope:hover {
+				transform: scale(1.12) rotate(-2deg);
+				filter: drop-shadow(0 0 8px #18181b);
+			}
+		</style>
+	</head>
+	<body class="min-h-screen flex flex-col">
+		<main class="flex-grow flex items-center justify-center p-4">
+			<div
+				class="max-w-2xl w-full text-center"
+				data-aos="fade-up"
+				data-aos-duration="1000"
+			>
+				<div
+					class="black-bg rounded-2xl p-10 shadow-2xl mb-8 border border-gray-800"
+				>
+					<h1 class="text-3xl md:text-4xl font-bold name-animation mb-6">
+						You've Got a Special Question
+					</h1>
+					<div class="flex justify-center mb-8">
+						<div
+							class="envelope cursor-pointer bg-gradient-to-br from-gray-900 via-gray-800 to-gray-700 p-3 rounded-xl shadow-lg border-2 border-gray-600 opacity-80"
+							style="box-shadow: 0 0 12px 2px #232323, 0 0 20px 4px #18181b"
+							onclick="window.location.href='question.html'"
+						>
+							<svg
+								xmlns="http://www.w3.org/2000/svg"
+								width="100"
+								height="100"
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="#fafafa"
+								stroke-width="2.5"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								style="filter: drop-shadow(0 0 12px #e5e5e5)"
+							>
+								<rect
+									x="2"
+									y="6"
+									width="20"
+									height="12"
+									rx="3"
+									fill="#232323"
+									stroke="#fafafa"
+								/>
+								<polyline
+									points="22,6 12,15 2,6"
+									stroke="#fafafa"
+									stroke-width="2.5"
+								/>
+							</svg>
+						</div>
+					</div>
+					<p class="text-gray-300 mb-6">
+						Click on the envelope to reveal your Question
+					</p>
+					<button
+						onclick="window.location.href='question.html'"
+						class="btn-mystery text-gray-100 font-semibold py-3 px-7 rounded-full inline-flex items-center shadow-lg"
+					>
+						<span>Open Question</span>
+						<i
+							data-feather="chevron-right"
+							class="ml-2"
+						></i>
+					</button>
+				</div>
+			</div>
+		</main>
+		<footer
+			class="black-bg text-gray-400 text-center py-4 border-t border-gray-800"
+		>
+			<p>
+				Made with
+				<i
+					data-feather="square"
+					class="inline text-red-500"
+				></i>
+				for someone special
+			</p>
+		</footer>
+		<script>
+			AOS.init();
+			feather.replace();
+		</script>
+	</body>
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0"
+		/>
+		<title>Happy Birthday Winnie!</title>
+		<script src="https://cdn.tailwindcss.com"></script>
+		<link
+			href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+			rel="stylesheet"
+		/>
+		<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+		<style>
+			@import url("https://fonts.googleapis.com/css2?family=Pacifico&family=Montserrat:wght@300;400;600&display=swap");
+
+			body {
+				font-family: "Montserrat", sans-serif;
+				background: linear-gradient(135deg, #f5f5dc 0%, #e9e5c9 100%);
+				color: #5c513a;
+				overflow-x: hidden;
+			}
+
+			.beige-bg {
+				background: linear-gradient(135deg, #f5f5dc 0%, #e9e5c9 100%);
+			}
+
+			.beige-dark {
+				color: #b8a77a;
+			}
+
+			.beige-card {
+				background: linear-gradient(
+					135deg,
+					rgba(245, 245, 220, 0.97) 0%,
+					rgba(233, 229, 201, 0.98) 100%
+				);
+				border: 2px solid #d6cfa1;
+				box-shadow: 0 20px 40px rgba(184, 167, 122, 0.15);
+			}
+
+			.name-animation {
+				font-family: "Pacifico", cursive;
+				background: none;
+				color: #14532d; /* Dark Green */
+				animation: glow 2s ease-in-out infinite alternate;
+			}
+
+			@keyframes glow {
+				from {
+					text-shadow: 0 0 5px rgba(184, 167, 122, 0.4);
+				}
+				to {
+					text-shadow: 0 0 12px rgba(184, 167, 122, 0.7),
+						0 0 24px rgba(233, 229, 201, 0.5);
+				}
+			}
+
+			#confetti-container {
+				pointer-events: none;
+				position: fixed;
+				left: 0;
+				right: 0;
+				bottom: 0;
+				top: auto;
+				width: 100vw;
+				height: 100vh;
+				z-index: 50;
+			}
+
+			.confetti {
+				position: absolute;
+				width: 12px;
+				height: 12px;
+				background-color: #b8a77a;
+				opacity: 0;
+				bottom: 0;
+				border-radius: 2px;
+				box-shadow: 0 0 8px 2px #d6cfa1;
+			}
+
+			@media (max-width: 640px) {
+				.confetti {
+					width: 16px;
+					height: 16px;
+				}
+			}
+
+			.beige-section {
+				background: linear-gradient(135deg, #f5f5dc 80%, #e9e5c9 100%);
+			}
+
+			.beige-border {
+				border-color: #d6cfa1;
+			}
+
+			.beige-icon {
+				color: #b8a77a;
+			}
+		</style>
+	</head>
+	<body class="min-h-screen beige-bg">
+		<div id="confetti-container"></div>
+
+		<main class="min-h-screen flex items-center justify-center p-4">
+			<div class="max-w-4xl w-full">
+				<div
+					class="beige-card rounded-xl p-8 md:p-12 relative overflow-hidden"
+					data-aos="zoom-in"
+					data-aos-duration="1000"
+				>
+					<div
+						class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-[#d6cfa1] via-[#b8a77a] to-[#e9e5c9]"
+					></div>
+
+					<div class="text-center mb-12">
+						<h1 class="text-4xl md:text-6xl font-bold mb-6">
+							<span class="name-animation">Happy Birthday Winnie!</span>
+						</h1>
+					</div>
+
+					<div
+						class="flex flex-col md:flex-row items-center justify-center gap-8 mb-12"
+					>
+						<!-- Removed both image containers -->
+						<div
+							class="w-full"
+							data-aos="fade-left"
+							data-aos-delay="500"
+						>
+							<div
+								class="beige-section text-[#5c513a] p-6 rounded-lg beige-border border-2"
+							>
+								<p class="mb-4">Dear Winnie,</p>
+								<p class="mb-4">
+									On this special day (and any other special day (I mean it
+									can't be only today)), I want you to know how amazing you are!
+									Your kindness, laughter, and beautiful spirit cause the green
+									leaves to fall.
+								</p>
+								<p class="mb-4">
+									May this year (and the other years to come) bring you endless
+									joy, success in all your endeavors, and happiness that grows
+									with each passing day.
+								</p>
+								<p>
+									Wishing you the most wonderful birthday filled with love and
+									sarcasm!
+								</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+						<div
+							class="text-center p-4 rounded-lg bg-[#f5f5dc] bg-opacity-90 shadow-sm"
+							data-aos="fade-up"
+							data-aos-delay="100"
+						>
+							<h3 class="text-xl font-bold beige-dark mb-2"><3</h3>
+							<p class="text-[#5c513a]">
+								May your heart always be full of love and happiness (even tho it
+								might not be the case all the time, -shrug) All the same may you
+								always find a reason to smile
+							</p>
+						</div>
+						<div
+							class="text-center p-4 rounded-lg bg-[#e9e5c9] bg-opacity-90 shadow-sm"
+							data-aos="fade-up"
+							data-aos-delay="300"
+						>
+							<h3 class="text-xl font-bold beige-dark mb-2">;)</h3>
+							<p class="text-[#5c513a]">
+								Wishing you countless moments of pure joy (____)
+							</p>
+						</div>
+						<div
+							class="text-center p-4 rounded-lg bg-[#f5f5dc] bg-opacity-90 shadow-sm"
+							data-aos="fade-up"
+							data-aos-delay="500"
+						>
+							<h3 class="text-xl font-bold beige-dark mb-2">*</h3>
+							<p class="text-[#5c513a]">
+								May all your dreams and aspirations come true
+							</p>
+						</div>
+					</div>
+
+					<div class="text-center">
+						<!-- Removed cake image -->
+						<p
+							class="text-lg italic beige-dark mb-8"
+							data-aos="fade-up"
+							data-aos-delay="800"
+						>
+							"Today is your day to shine! Celebrate yourself and all the
+							wonderful things that make you unique."
+						</p>
+						<button
+							onclick="createConfetti()"
+							class="bg-[#b8a77a] hover:bg-[#d6cfa1] text-[#5c513a] font-semibold py-3 px-8 rounded-full inline-flex items-center transition-all duration-300 transform hover:scale-105 border border-[#e9e5c9]"
+						>
+							<span>Celebrate!</span>
+							<i
+								data-feather="chevron-right"
+								class="ml-2"
+							></i>
+						</button>
+					</div>
+				</div>
+			</div>
+		</main>
+
+		<footer
+			class="beige-section text-[#5c513a] text-center py-6 border-t border-[#d6cfa1]"
+		>
+			<p class="mb-2">
+				Made with
+				<i
+					data-feather="circle"
+					class="inline text-[#b8a77a]"
+				></i>
+				for Winnie
+			</p>
+			<p class="text-sm opacity-80">Vibe Coded With AI (Had to change the wording a bit)</p>
+		</footer>
+
+		<script>
+			AOS.init();
+			feather.replace();
+
+			anime.timeline({ loop: false }).add({
+				targets: ".name-animation",
+				opacity: [0, 1],
+				easing: "easeInOutQuad",
+				duration: 1500,
+				delay: 500,
+			});
+
+			let confettiClicks = 0;
+
+			function createConfetti() {
+				confettiClicks++;
+				if (confettiClicks === 3) {
+					setTimeout(() => {
+						alert("It has finished reloading");
+					}, 1200); // faster message
+				}
+				const container = document.getElementById("confetti-container");
+				const colors = ["#b8a77a", "#e9e5c9", "#f5f5dc", "#fffbe6"];
+				const screenHeight = window.innerHeight;
+				const screenWidth = window.innerWidth;
+
+				for (let i = 0; i < (screenWidth < 640 ? 60 : 100); i++) {
+					const confetti = document.createElement("div");
+					confetti.className = "confetti";
+					confetti.style.left = Math.random() * screenWidth + "px";
+					confetti.style.backgroundColor =
+						colors[Math.floor(Math.random() * colors.length)];
+					confetti.style.width =
+						(screenWidth < 640
+							? Math.random() * 12 + 8
+							: Math.random() * 10 + 5) + "px";
+					confetti.style.height =
+						(screenWidth < 640
+							? Math.random() * 12 + 8
+							: Math.random() * 10 + 5) + "px";
+					confetti.style.bottom = "0px";
+					container.appendChild(confetti);
+
+					anime({
+						targets: confetti,
+						translateY: [0, -screenHeight + 80],
+						translateX: [0, Math.random() * 200 - 100],
+						rotate: [0, Math.random() * 360],
+						opacity: [1, 0],
+						duration: Math.random() * 1200 + 800, // much faster confetti
+						easing: "easeInQuad",
+						complete: function () {
+							confetti.remove();
+						},
+					});
+				}
+			}
+
+			setTimeout(createConfetti, 800); // faster
+		</script>
+	</body>
+</html>
